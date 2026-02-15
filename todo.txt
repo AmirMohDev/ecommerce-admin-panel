@@ -1,0 +1,5 @@
+create laptops section
+create product page 
+create filter attr in product 
+create header and footer section
+create errorBoundry section

@@ -1,0 +1,24 @@
+@import "tailwindcss";
+.swiper-button-next,
+.swiper-button-prev {
+  @apply bg-gray-200
+   text-gray-500
+   rounded-full 
+   p-3;
+}
+.swiper-navigation-icon {
+  @apply text-gray-700;
+  font: 600;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  @apply hidden!;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  @apply lg:flex!;
+}
+.swiper-navigation-icon {
+  @apply h-[15px]!
+  w-[15px];
+}
